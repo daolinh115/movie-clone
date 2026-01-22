@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components{
+    .tab-item-container{
+        @apply items-center justify-center h-[52px] min-w-[120px]
+    }
+}
